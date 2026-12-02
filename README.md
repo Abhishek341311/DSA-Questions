@@ -14,6 +14,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Abhishek341311/DSA-Questions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Abhishek341311/DSA-Questions/tree/master/0015-3sum) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Abhishek341311/DSA-Questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0078-subsets](https://github.com/Abhishek341311/DSA-Questions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Abhishek341311/DSA-Questions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Abhishek341311/DSA-Questions/tree/master/0137-single-number-ii) |
@@ -149,6 +150,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Abhishek341311/DSA-Questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/Abhishek341311/DSA-Questions/tree/master/1004-max-consecutive-ones-iii) |
 ## Sliding Window
 |  |
