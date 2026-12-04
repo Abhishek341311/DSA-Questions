@@ -23,6 +23,7 @@
 | [0645-set-mismatch](https://github.com/Abhishek341311/DSA-Questions/tree/master/0645-set-mismatch) |
 | [0739-daily-temperatures](https://github.com/Abhishek341311/DSA-Questions/tree/master/0739-daily-temperatures) |
 | [0861-score-after-flipping-matrix](https://github.com/Abhishek341311/DSA-Questions/tree/master/0861-score-after-flipping-matrix) |
+| [0875-koko-eating-bananas](https://github.com/Abhishek341311/DSA-Questions/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Abhishek341311/DSA-Questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Abhishek341311/DSA-Questions/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Abhishek341311/DSA-Questions/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -151,6 +152,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Abhishek341311/DSA-Questions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0875-koko-eating-bananas](https://github.com/Abhishek341311/DSA-Questions/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Abhishek341311/DSA-Questions/tree/master/1004-max-consecutive-ones-iii) |
 ## Sliding Window
 |  |
