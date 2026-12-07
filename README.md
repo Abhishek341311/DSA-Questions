@@ -15,6 +15,7 @@
 | [0001-two-sum](https://github.com/Abhishek341311/DSA-Questions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Abhishek341311/DSA-Questions/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Abhishek341311/DSA-Questions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0048-rotate-image](https://github.com/Abhishek341311/DSA-Questions/tree/master/0048-rotate-image) |
 | [0078-subsets](https://github.com/Abhishek341311/DSA-Questions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Abhishek341311/DSA-Questions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Abhishek341311/DSA-Questions/tree/master/0137-single-number-ii) |
@@ -56,6 +57,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Abhishek341311/DSA-Questions/tree/master/0029-divide-two-integers) |
+| [0048-rotate-image](https://github.com/Abhishek341311/DSA-Questions/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/Abhishek341311/DSA-Questions/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/Abhishek341311/DSA-Questions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Abhishek341311/DSA-Questions/tree/master/0342-power-of-four) |
@@ -147,6 +149,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Abhishek341311/DSA-Questions/tree/master/0048-rotate-image) |
 | [0861-score-after-flipping-matrix](https://github.com/Abhishek341311/DSA-Questions/tree/master/0861-score-after-flipping-matrix) |
 ## Enumeration
 |  |
