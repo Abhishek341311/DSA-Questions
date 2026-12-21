@@ -61,6 +61,7 @@
 | [0048-rotate-image](https://github.com/Abhishek341311/DSA-Questions/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/Abhishek341311/DSA-Questions/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/Abhishek341311/DSA-Questions/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/Abhishek341311/DSA-Questions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Abhishek341311/DSA-Questions/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Abhishek341311/DSA-Questions/tree/master/0371-sum-of-two-integers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Abhishek341311/DSA-Questions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
@@ -146,6 +147,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Abhishek341311/DSA-Questions/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/Abhishek341311/DSA-Questions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Abhishek341311/DSA-Questions/tree/master/0342-power-of-four) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Abhishek341311/DSA-Questions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Matrix
