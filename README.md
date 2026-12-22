@@ -59,6 +59,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/Abhishek341311/DSA-Questions/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/Abhishek341311/DSA-Questions/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/Abhishek341311/DSA-Questions/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/Abhishek341311/DSA-Questions/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/Abhishek341311/DSA-Questions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Abhishek341311/DSA-Questions/tree/master/0326-power-of-three) |
@@ -148,6 +149,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Abhishek341311/DSA-Questions/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Abhishek341311/DSA-Questions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Abhishek341311/DSA-Questions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Abhishek341311/DSA-Questions/tree/master/0342-power-of-four) |
